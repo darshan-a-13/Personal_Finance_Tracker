@@ -26,6 +26,3 @@ A personal finance management system built in a macro-enabled Excel workbook. En
 The workbook and VBA code are not published. I can demonstrate the working tracker on request.
 
 ---
-
-© 2027 YOUR NAME. All rights reserved.
-This project is shared for portfolio purposes only. It may not be copied, modified or reused without permission.
